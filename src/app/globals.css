@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --studio-bg: #f6f3ec;
+  --studio-text: #161412;
+  --studio-muted: #6a645b;
+  --studio-accent: #161412;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--studio-bg);
+  color: var(--studio-text);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.font-editorial {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+.font-mono-label {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* 3D two-sided perspective flip container for garment photographs */
+.garment-flip-scene {
+  perspective: 1400px;
+}
+
+.garment-flip-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.garment-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.garment-face-back {
+  transform: rotateY(180deg);
+}
+
+/* Brushed chrome rail metallic sheen */
+.chrome-rail {
+  background: linear-gradient(
+    180deg,
+    #f9fafb 0%,
+    #d4d7dc 22%,
+    #8b9098 48%,
+    #e5e7eb 74%,
+    #787d85 100%
+  );
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Hide scrollbars cleanly where custom drag/swipe is used */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
