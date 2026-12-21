@@ -1,4 +1,4 @@
-# THREAD THEORY
+#THREAD THEORY
 ### Wear Your Difference.
 
 A modern, interactive premium clothing storefront designed to deliver a unique digital shopping experience.
